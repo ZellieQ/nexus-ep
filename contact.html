@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nexus Execution Partners</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Nexus Execution Partners</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="hero-content">
+            <h1>Let's build something institutional.</h1>
+            <p class="hero-subtitle">Tell us what you're building. We'll show you how we can accelerate it.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-wrapper">
+            <!-- Form Side -->
+            <div class="contact-form-wrap">
+                <h2>Send us a message</h2>
+                <form onsubmit="event.preventDefault()">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organization">Organization</label>
+                        <input type="text" id="organization" name="organization" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inquiry-type">Type of Inquiry</label>
+                        <select id="inquiry-type" name="inquiry-type" required>
+                            <option value="">Select an option</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="agentic">Agentic Intelligence & Tech</option>
+                            <option value="institutional">Institutional Frameworks</option>
+                            <option value="execution">Execution & Delivery</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="form-submit">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Info Side -->
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>Email</h3>
+                    <p><a href="mailto:hello@nexusep.com">hello@nexusep.com</a></p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Location</h3>
+                    <p>Lagos • Nairobi • London</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Response Time</h3>
+                    <p>Within 24 hours</p>
+                </div>
+
+                <div class="info-card schedule-card">
+                    <h3>Schedule a Call</h3>
+                    <button class="btn-primary">Book a Meeting</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations Section -->
+    <section class="locations-section">
+        <div class="section-container">
+            <h2>Our Office Locations</h2>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <h3>Lagos, Nigeria</h3>
+                    <p>West Africa HQ. Strategy, execution, and client operations.</p>
+                </div>
+
+                <div class="location-card">
+                    <h3>Nairobi, Kenya</h3>
+                    <p>East Africa hub. Regional partnerships and market intelligence.</p>
+                </div>
+
+                <div class="location-card">
+                    <h3>London, UK</h3>
+                    <p>International advisory. Capital markets and global partnerships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <input type="checkbox" id="faq-1" class="faq-toggle">
+                    <label for="faq-1" class="faq-question">
+                        <span>What does a typical engagement look like?</span>
+                        <span class="faq-icon">+</span>
+                    </label>
+                    <div class="faq-answer">
+                        <p>Our engagements typically begin with a discovery phase where we understand your objectives, market context, and challenges. We then move into a structured execution phase with regular milestones, transparent reporting, and collaborative decision-making. Most engagements range from 3-12 months depending on scope and complexity.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq-2" class="faq-toggle">
+                    <label for="faq-2" class="faq-question">
+                        <span>What industries do you serve?</span>
+                        <span class="faq-icon">+</span>
+                    </label>
+                    <div class="faq-answer">
+                        <p>We serve a diverse range of industries including fintech, technology, energy, healthcare, and infrastructure. Our expertise in agentic intelligence and institutional frameworks allows us to work across sectors with deep sector knowledge and cross-industry best practices.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq-3" class="faq-toggle">
+                    <label for="faq-3" class="faq-question">
+                        <span>What makes Nexus different from other consulting firms?</span>
+                        <span class="faq-icon">+</span>
+                    </label>
+                    <div class="faq-answer">
+                        <p>Nexus combines strategic advisory with hands-on execution. We don't just recommend solutions—we implement them. Our focus on agentic intelligence and institutional frameworks, coupled with our regional presence across Africa and international partnerships, positions us uniquely to accelerate your growth in emerging and developed markets.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq-4" class="faq-toggle">
+                    <label for="faq-4" class="faq-question">
+                        <span>Do you work with early-stage companies?</span>
+                        <span class="faq-icon">+</span>
+                    </label>
+                    <div class="faq-answer">
+                        <p>Yes, we work with companies at all stages of growth. Whether you're a pre-seed startup or an established enterprise, we tailor our engagement model and pricing to match your stage and needs. Early-stage companies particularly benefit from our operational expertise and institutional frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Nexus Execution Partners</h4>
+                    <p>Building institutional excellence across Africa and beyond.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><a href="mailto:hello@nexusep.com">hello@nexusep.com</a></p>
+                    <p>Lagos • Nairobi • London</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexus Execution Partners. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
