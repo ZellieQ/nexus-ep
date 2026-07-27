@@ -797,6 +797,77 @@ footer {
 .faq-toggle:checked ~ .faq-question .faq-icon { transform: rotate(180deg); }
 .faq-toggle:checked ~ .faq-answer { max-height: 300px; }
 
+/* ─── INSIGHTS / ARTICLE ─── */
+.article-hero {
+  padding: 160px 60px 90px; background: var(--midnight);
+  position: relative; overflow: hidden;
+}
+.article-hero::before {
+  content: ''; position: absolute; top: -200px; right: -200px;
+  width: 800px; height: 800px;
+  background: radial-gradient(circle, rgba(13,148,136,0.12) 0%, transparent 60%);
+  border-radius: 50%;
+}
+.article-hero-content { position: relative; z-index: 1; max-width: 780px; }
+.article-hero .section-tag { color: var(--teal-glow); margin-bottom: 20px; }
+.article-hero h1 {
+  font-family: 'DM Serif Display', serif; font-size: 46px; color: white;
+  line-height: 1.2; letter-spacing: -0.5px; margin-bottom: 20px;
+}
+.article-dek {
+  font-size: 19px; color: var(--gray); font-weight: 300;
+  line-height: 1.7; max-width: 640px; margin-bottom: 28px;
+}
+.article-meta {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  font-family: 'JetBrains Mono', monospace; font-size: 12px;
+  color: var(--gray); text-transform: uppercase; letter-spacing: 1px;
+}
+
+.article-body { padding: 80px 60px 20px; max-width: 780px; margin: 0 auto; }
+.article-lede {
+  font-size: 20px; color: var(--graphite); line-height: 1.8;
+  font-weight: 400; margin-bottom: 16px;
+  padding-bottom: 40px; border-bottom: 1px solid var(--off-white);
+}
+.article-closer-text {
+  font-size: 19px; color: var(--navy); font-weight: 500;
+  line-height: 1.7; padding: 40px 0 60px; font-style: italic;
+}
+
+.roadmap-step { padding: 44px 0; border-bottom: 1px solid var(--off-white); }
+.roadmap-step:last-of-type { border-bottom: none; }
+.roadmap-step-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 16px; }
+.roadmap-step-num {
+  font-family: 'DM Serif Display', serif; font-size: 36px; color: var(--teal);
+}
+.roadmap-step h2 { font-size: 24px; font-weight: 700; color: var(--navy); }
+.roadmap-step > p { font-size: 16px; color: var(--graphite); line-height: 1.7; margin-bottom: 20px; }
+
+.roadmap-list { list-style: none; margin: 0 0 8px; }
+.roadmap-list li {
+  padding: 12px 0 12px 26px; position: relative;
+  font-size: 15px; color: var(--graphite); border-top: 1px solid var(--off-white);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+}
+.roadmap-list li:first-child { border-top: none; }
+.roadmap-list li::before {
+  content: '→'; position: absolute; left: 0; color: var(--teal); font-weight: 700;
+}
+
+.roadmap-note {
+  background: var(--off-white); border-left: 3px solid var(--amber);
+  padding: 16px 20px; font-size: 14px; color: var(--graphite);
+  border-radius: 0 8px 8px 0; margin-top: 8px;
+}
+
+.tool-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.tool-chip {
+  font-family: 'JetBrains Mono', monospace; font-size: 12px;
+  padding: 5px 12px; background: var(--off-white); border-radius: 999px;
+  color: var(--graphite); border: 1px solid rgba(13,148,136,0.15);
+}
+
 /* ─── RESPONSIVE ─── */
 @media (max-width: 1024px) {
   .hero h1 { font-size: 48px; }
@@ -822,6 +893,7 @@ footer {
   .impact-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-wrapper { grid-template-columns: 1fr; }
   .locations-grid { grid-template-columns: 1fr; }
+  .article-hero h1 { font-size: 38px; }
 }
 
 @media (max-width: 768px) {
@@ -843,8 +915,10 @@ footer {
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .section-title { font-size: 28px; }
   .section-desc { font-size: 16px; }
-  .about-hero, .services-hero, .cs-hero, .contact-hero { padding: 100px 24px 60px; }
-  .about-hero h1, .services-hero h1, .cs-hero h1, .contact-hero h1 { font-size: 36px; }
+  .about-hero, .services-hero, .cs-hero, .contact-hero, .article-hero { padding: 100px 24px 60px; }
+  .about-hero h1, .services-hero h1, .cs-hero h1, .contact-hero h1, .article-hero h1 { font-size: 30px; }
+  .article-body { padding: 60px 24px 20px; }
+  .roadmap-step-num { font-size: 28px; }
   .mission-section, .story-section, .values-section, .team-section { padding: 60px 24px; }
   .values-grid, .team-grid { grid-template-columns: 1fr; }
   .service-detail { padding: 60px 24px; }
